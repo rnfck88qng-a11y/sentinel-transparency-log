@@ -94,3 +94,7 @@ CTP recommends one anchor a week. When a window is missed, the next anchor carri
 This log implements the Controlled Transparency Protocol (CTP) v1. See [CTP_SPEC.md](CTP_SPEC.md) for the full specification.
 
 Determinism over interpretation. Proof over assertion. Discipline over exposure.
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE).
